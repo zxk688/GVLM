@@ -2,7 +2,7 @@
 
 # 1. Introduction
 
-**GVLM v1.1** is a multi-modal version of GVLM. It contains geo-referenced remote sensing images with high-quality labels.
+**GVLM v1.1** is a multi-modal version of GVLM. This release provides remote sensing images and high-quality labels without embedded georeferencing.
 
 # 2. Event Details
 This dataset covers 7 typical landslide events in recent years. Sites are standardized as "City/Region, Country" with their dates following the YYYY-MM-DD format.
@@ -54,8 +54,9 @@ GVLM_1.1_8bit/
 ```
 # 5. Download
 
-GVLM_1.1_8bit.zip from Baidu Netdisk or Google Drive:
-
+Download `GVLM_1.1_8bit.zip` from Baidu Netdisk or Google Drive:
+* **Baidu Netdisk**: [Access Link](https://pan.baidu.com/s/17Q2QACnl2kJtX7ObOq8Uiw?pwd=qwer) (PWD: `qwer`)
+* **Google Drive**: [Access Link](https://drive.google.com/file/d/1fFmVQDEg_ka4onthewXBYAIHP5PVHi6o/view?usp=drive_link)
 
 
 # 6. Acknowledgement
